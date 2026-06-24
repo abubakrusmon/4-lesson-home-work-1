@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\4 lesson home work\bin\Debug\net10.0\4 lesson home work.exe
+C:\Users\Asus\Desktop\4 lesson home work\bin\Debug\net10.0\4 lesson home work.deps.json
+C:\Users\Asus\Desktop\4 lesson home work\bin\Debug\net10.0\4 lesson home work.runtimeconfig.json
+C:\Users\Asus\Desktop\4 lesson home work\bin\Debug\net10.0\4 lesson home work.dll
+C:\Users\Asus\Desktop\4 lesson home work\bin\Debug\net10.0\4 lesson home work.pdb
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.AssemblyInfo.cs
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.dll
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\refint\4 lesson home work.dll
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.pdb
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\4 lesson home work.genruntimeconfig.cache
+C:\Users\Asus\Desktop\4 lesson home work\obj\Debug\net10.0\ref\4 lesson home work.dll
